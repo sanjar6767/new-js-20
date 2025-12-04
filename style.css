@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Science Gothic", sans-serif;
+    text-shadow: 2px 2px 5px grey
+}
+.div{
+    width: 200px;
+    height: 300px;
+    border-radius: 12px;
+    border: 1px solid black;
+}
